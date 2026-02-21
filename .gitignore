@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Output
+out/
+dist/
+
+# Recordings (generated at runtime)
+public/recordings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+
+# Auth state (contains credentials)
+auth-state.json
+
+# Research report (internal)
+research-report.md

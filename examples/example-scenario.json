@@ -1,0 +1,72 @@
+{
+  "version": "1.0",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "branding": {
+    "title": "GitHub Explore",
+    "subtitle": "Discover trending repositories",
+    "primaryColor": "#238636",
+    "secondaryColor": "#0d1117",
+    "fontFamily": "Inter",
+    "companyName": "Demo Video"
+  },
+  "intro": {
+    "durationSeconds": 3,
+    "animation": "fade",
+    "showLogo": false,
+    "backgroundStyle": "gradient"
+  },
+  "outro": {
+    "durationSeconds": 3,
+    "ctaText": "Start Exploring",
+    "ctaUrl": "https://github.com/explore",
+    "animation": "fade"
+  },
+  "transition": {
+    "type": "fade",
+    "durationFrames": 15
+  },
+  "scenes": [
+    {
+      "id": "scene-01",
+      "title": "GitHub Explore Page",
+      "actions": [
+        { "type": "goto", "url": "https://github.com/explore" },
+        { "type": "wait", "ms": 2000 }
+      ],
+      "captionText": "GitHub Explore lets you discover trending repositories and topics.",
+      "captionPosition": "bottom",
+      "captionStyle": "subtitle"
+    },
+    {
+      "id": "scene-02",
+      "title": "Browse Trending",
+      "actions": [
+        { "type": "click", "selector": "a[href='/trending']", "description": "Click Trending link" },
+        { "type": "wait", "ms": 1500 },
+        { "type": "scroll", "direction": "down", "amount": 400 }
+      ],
+      "captionText": "See which repositories are gaining the most stars today.",
+      "captionPosition": "bottom",
+      "captionStyle": "subtitle",
+      "highlightClicks": true
+    },
+    {
+      "id": "scene-03",
+      "title": "Filter by Language",
+      "actions": [
+        { "type": "scroll", "direction": "up", "amount": 400 },
+        { "type": "wait", "ms": 500 },
+        { "type": "click", "selector": "#select-menu-language", "description": "Open language filter" },
+        { "type": "wait", "ms": 800 }
+      ],
+      "captionText": "Filter trending repos by your favorite programming language.",
+      "captionPosition": "top",
+      "captionStyle": "callout",
+      "highlightClicks": true
+    }
+  ]
+}
